@@ -1,0 +1,184 @@
+# 📦 Sistema de Estoque - Python + CustomTkinter
+
+Sistema simples de controle de estoque desenvolvido em **Python**, utilizando **CustomTkinter** para interface gráfica, **SQLite** para armazenamento dos dados e integração com uma **API de cotação do dólar**.
+
+---
+
+## 🚀 Funcionalidades
+
+✔️ Cadastrar produtos  
+✔️ Validar nome e quantidade  
+✔️ Listar produtos cadastrados  
+✔️ Excluir produtos do estoque  
+✔️ Consultar cotação do dólar em tempo real via API  
+✔️ Interface gráfica moderna com CustomTkinter  
+
+---
+
+## 🛠 Tecnologias utilizadas
+
+- Python
+- CustomTkinter
+- SQLite3
+- Requests
+- API AwesomeAPI
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+projeto/
+│
+├── estoque.py
+├── estoque.db
+└── README.md
+```
+
+---
+
+## 📥 Instalação
+
+### 1. Clone o repositório
+
+```bash
+git clone LINK_DO_SEU_REPOSITORIO
+```
+
+### 2. Entre na pasta
+
+```bash
+cd nome-do-projeto
+```
+
+### 3. Crie um ambiente virtual
+
+Windows:
+
+```bash
+python -m venv .venv
+```
+
+Ativar:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 4. Instale as bibliotecas
+
+```bash
+pip install customtkinter requests
+```
+
+---
+
+## ▶️ Executando o projeto
+
+Execute:
+
+```bash
+python estoque.py
+```
+
+---
+
+## 🧠 Funcionamento
+
+### Cadastro
+
+O usuário informa:
+
+- Nome do produto
+- Quantidade
+
+Regras:
+- Nome deve possuir pelo menos 2 caracteres
+- Quantidade deve ser numérica
+- Quantidade não pode ser negativa
+
+---
+
+### Listagem
+
+Exibe todos os produtos cadastrados no banco SQLite.
+
+Exemplo:
+
+```
+Arroz - 10
+Feijão - 20
+Macarrão - 8
+```
+
+---
+
+### Exclusão
+
+Remove um produto pelo nome informado.
+
+---
+
+### Consulta da API
+
+Busca automaticamente a cotação atual do dólar usando:
+
+```
+https://economia.awesomeapi.com.br/json/last/USD-BRL
+```
+
+Exemplo:
+
+```
+Dólar: R$5.43
+```
+
+---
+
+## 🗃 Banco de Dados
+
+Tabela criada automaticamente:
+
+```sql
+CREATE TABLE produtos(
+    produto TEXT,
+    quantidade INTEGER
+)
+```
+
+Banco utilizado:
+
+```
+estoque.db
+```
+
+---
+
+## 📸 Interface
+
+Tela contendo:
+
+- Campo Produto
+- Campo Quantidade
+- Botão Cadastrar
+- Botão Listar
+- Botão Excluir
+- Botão API
+- Área de exibição dos resultados
+
+---
+
+## 🔮 Melhorias futuras
+
+- Editar produtos
+- Pesquisar produto
+- Controle de entrada e saída
+- Relatórios
+- Login de usuário
+- Exportar para Excel
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido para fins de estudo em Python, banco de dados e APIs.
